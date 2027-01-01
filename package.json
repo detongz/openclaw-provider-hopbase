@@ -1,0 +1,59 @@
+{
+  "name": "openclaw-provider-hopbase",
+  "version": "0.1.0",
+  "description": "HopBase chat, Anthropic Messages and text-to-video providers for OpenClaw.",
+  "type": "module",
+  "license": "MIT",
+  "author": "DetongZ",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/detongz/openclaw-provider-hopbase.git"
+  },
+  "homepage": "https://github.com/detongz/openclaw-provider-hopbase#readme",
+  "bugs": {
+    "url": "https://github.com/detongz/openclaw-provider-hopbase/issues"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "hopbase",
+    "model-provider",
+    "video-generation"
+  ],
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "models.js",
+    "video.js",
+    "scripts/discover.js",
+    "openclaw.plugin.json"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "discover": "node scripts/discover.js"
+  },
+  "engines": {
+    "node": ">=24.16.0 <25 || >=26.1.0"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.12.26"
+  },
+  "peerDependenciesMeta": {
+    "openclaw": {
+      "optional": true
+    }
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "providers": [
+      "hopbase",
+      "hopbase-claude"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.12.26",
+      "minGatewayVersion": "2026.12.26"
+    }
+  }
+}
